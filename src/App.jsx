@@ -242,12 +242,7 @@ function App() {
     </div>
     
     <div className="md:hidden flex items-center space-x-4">
-      <button 
-        onClick={toggleDarkMode}
-        className="p-2 rounded-full bg-gray-100 dark:bg-gray-800 border border-gray-300 dark:border-gray-700"
-      >
-        {darkMode ? '☀️' : '🌙'}
-      </button>
+      
       <button className="text-gray-900 dark:text-gray-100">
         <span className="text-2xl">☰</span>
       </button>
