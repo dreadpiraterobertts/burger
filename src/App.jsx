@@ -166,14 +166,15 @@ function App() {
         }
         
         .nav-blur {
-          backdrop-filter: blur(10px);
-          background: rgba(255, 255, 255, 0.9);
-        }
-        
-        .dark .nav-blur {
-          background: rgba(26, 32, 44, 0.9);
-        }
-        
+        backdrop-filter: blur(10px);
+        background: rgba(255, 255, 255, 0.95);
+        color: rgba(17, 24, 39, 0.95);
+      }
+
+      .dark .nav-blur {
+        background: rgba(17, 24, 39, 0.95);
+      }
+              
         .floating {
           animation: floating 3s ease-in-out infinite;
         }
@@ -203,60 +204,60 @@ function App() {
       `}</style>
 
       {/* Navigation */}
-      <nav className="fixed w-full nav-blur shadow-lg z-50">
-        <div className="container mx-auto px-4 py-3 flex justify-between items-center">
-          <div className="flex items-center">
-            <img 
-              src={burgerImages.logo} 
-              alt="Pickles Burger Logo" 
-              className="w-12 h-12 rounded-full object-cover mr-3 border-2 border-green-500"
-            />
-            <span className="text-2xl font-bold bg-gradient-to-r from-green-600 to-emerald-500 bg-clip-text text-transparent">
-              Pickles Burger
-            </span>
-          </div>
-          
-          <div className="hidden md:flex space-x-8 items-center">
-            <a href="#home" className="text-gray-700 dark:text-gray-300 hover:text-green-600 dark:hover:text-green-400 font-medium transition-colors">Home</a>
-            <a href="#menu" className="text-gray-700 dark:text-gray-300 hover:text-green-600 dark:hover:text-green-400 font-medium transition-colors">Menu</a>
-            <a href="#branches" className="text-gray-700 dark:text-gray-300 hover:text-green-600 dark:hover:text-green-400 font-medium transition-colors">Locations</a>
-            <a href="#posts" className="text-gray-700 dark:text-gray-300 hover:text-green-600 dark:hover:text-green-400 font-medium transition-colors">Specials</a>
-            
-            {/* Dark Mode Toggle */}
-            <button 
-              onClick={toggleDarkMode}
-              className="ml-4 p-2 rounded-full bg-gray-200 dark:bg-gray-700 hover:bg-gray-300 dark:hover:bg-gray-600 transition-colors"
-              aria-label="Toggle dark mode"
-            >
-              {darkMode ? (
-                <span className="text-xl">☀️</span>
-              ) : (
-                <span className="text-xl">🌙</span>
-              )}
-            </button>
-            
-            <button className="bg-gradient-to-r from-green-600 to-emerald-500 text-white font-bold py-2 px-6 rounded-full hover:from-green-700 hover:to-emerald-600 transition-all transform hover:scale-105">
-              Order Now
-            </button>
-          </div>
-          
-          <div className="md:hidden flex items-center space-x-4">
-            <button 
-              onClick={toggleDarkMode}
-              className="p-2 rounded-full bg-gray-200 dark:bg-gray-700"
-            >
-              {darkMode ? '☀️' : '🌙'}
-            </button>
-            <button className="text-gray-700 dark:text-gray-300">
-              <span className="text-2xl">☰</span>
-            </button>
-          </div>
-        </div>
-      </nav>
+     <nav className="fixed w-full bg-white/95 dark:bg-gray-900/95 backdrop-blur-lg shadow-lg z-50">
+  <div className="container mx-auto px-4 py-3 flex justify-between items-center">
+    <div className="flex items-center">
+      <img 
+        src={burgerImages.logo} 
+        alt="Pickles Burger Logo" 
+        className="w-12 h-12 rounded-full object-cover mr-3 border-2 border-green-500"
+      />
+      <span className="text-2xl font-bold bg-gradient-to-r from-green-600 to-emerald-500 bg-clip-text text-transparent">
+        Pickles Burger
+      </span>
+    </div>
+    
+    <div className="hidden md:flex space-x-8 items-center">
+      <a href="#home" className="text-gray-900 dark:text-gray-100 hover:text-green-600 dark:hover:text-green-400 font-medium transition-colors duration-200">Home</a>
+      <a href="#menu" className="text-gray-900 dark:text-gray-100 hover:text-green-600 dark:hover:text-green-400 font-medium transition-colors duration-200">Menu</a>
+      <a href="#branches" className="text-gray-900 dark:text-gray-100 hover:text-green-600 dark:hover:text-green-400 font-medium transition-colors duration-200">Locations</a>
+      <a href="#posts" className="text-gray-900 dark:text-gray-100 hover:text-green-600 dark:hover:text-green-400 font-medium transition-colors duration-200">Specials</a>
+      
+      {/* Dark Mode Toggle */}
+     {/*  <button 
+        onClick={toggleDarkMode}
+        className="ml-4 p-2 rounded-full bg-gray-100 dark:bg-gray-800 hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors duration-200 border border-gray-300 dark:border-gray-700"
+        aria-label="Toggle dark mode"
+      >
+        {darkMode ? (
+          <span className="text-xl">☀️</span>
+        ) : (
+          <span className="text-xl">🌙</span>
+        )}
+      </button> */}
+      
+      <button className="bg-gradient-to-r from-green-600 to-emerald-500 text-white font-bold py-2 px-6 rounded-full hover:from-green-700 hover:to-emerald-600 transition-all duration-200 transform hover:scale-105 shadow-md hover:shadow-lg">
+        Order Now
+      </button>
+    </div>
+    
+    <div className="md:hidden flex items-center space-x-4">
+      <button 
+        onClick={toggleDarkMode}
+        className="p-2 rounded-full bg-gray-100 dark:bg-gray-800 border border-gray-300 dark:border-gray-700"
+      >
+        {darkMode ? '☀️' : '🌙'}
+      </button>
+      <button className="text-gray-900 dark:text-gray-100">
+        <span className="text-2xl">☰</span>
+      </button>
+    </div>
+  </div>
+</nav>
 
       {/* Hero Section */}
       <section id="home" className="hero-gradient min-h-screen flex items-center pt-16">
-        <div className="container mx-auto px-4 text-center mt-10 text-white">
+        <div className="container mx-auto px-4 text-center m text-white">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
