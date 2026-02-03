@@ -261,12 +261,12 @@ function App() {
           >
              
             
-            <h1 className="text-5xl md:text-7xl font-bold mt-10 mb-6 leading-tight">
+            <h1 className="text-4xl md:text-7xl font-bold mt-10 mb-6 leading-tight">
               Crafted with <span className="text-green-400">Freshness</span>,<br />
               Served with <span className="text-green-400">Passion</span>
             </h1>
             
-            <p className="text-xl md:text-2xl mb-8 opacity-90 max-w-3xl mx-auto">
+            <p className="text-l md:text-2xl mb-8 opacity-90 max-w-3xl mx-auto">
               Experience the perfect blend of juicy patties, crispy pickles, and our signature sauce
             </p>
             
